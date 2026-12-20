@@ -1,0 +1,17 @@
+class Solution {
+public:
+    int findComplement(int num) {
+        int result = 0;
+        int bit = 1;
+        while (num > 0) 
+        {
+            if ((num & 1) == 0) 
+            {
+                result |= bit;
+            }
+            num >>= 1;
+            bit <<= 1;
+        }
+        return result;
+    }
+};
